@@ -1,0 +1,4 @@
+# 本项目只使用 Python 标准库（csv / bisect / tracemalloc / unittest），
+# 不需要第三方依赖。若后续可视化改用 matplotlib，再在此处补充版本约束。
+#
+# 运行环境：Python >= 3.10（使用 `X | None` 类型标注与 dataclass）

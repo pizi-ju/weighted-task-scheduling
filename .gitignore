@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# 课程数据包较大，不纳入版本库；按 README 放置到 student_data/02_scheduling
+student_data/
+
+# 单次运行的临时产物（results/summary.tsv 属于实验证据，保留并提交）
+result.tsv
+greedy.tsv
+results/*.html
+*.log
+.DS_Store
