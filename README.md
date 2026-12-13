@@ -141,16 +141,27 @@ scheduling/
 ├─ bench/run_bench.py     # 全数据集基准（时间 / 内存 / 贪心差距）
 ├─ viz/gantt.py           # HTML 甘特图
 ├─ samples/               # 自带小样例
-├─ results/               # 基准与可视化输出
+├─ results/               # 基准与可视化输出（summary.tsv 为实验证据，随仓库提交）
+├─ report/                # 课程报告（docx + pdf）
 └─ TEAM.md                # 小组分工
 ```
 
-## 8. 小组分工
+## 8. 交付物
+
+| 产物 | 位置 | 说明 |
+| --- | --- | --- |
+| 课程报告 | `report/大作业报告_任务调度.docx` | 6 页，含伪代码、正确性证明、复杂度与实验结果；同名 `.pdf` 为预览版 |
+| 实验证据 | `results/summary.tsv` | 五组数据的时间、内存峰值与贪心差距，由 `bench/run_bench.py` 生成 |
+| 演示材料 | `results/*.html` | 甘特图，现场用 `viz/gantt.py` 生成，不提交 |
+
+报告中的数字全部来自 `results/summary.tsv`，重跑 `bench/run_bench.py` 即可复现。
+
+## 9. 小组分工
 
 详见 [`TEAM.md`](TEAM.md)：A 算法核心（刘宏宇）、B 策略对照与正确性（龚紫健）、
-C 工程与工具链（布嘉琪）、D 实验与报告（沈吉源）。
+C 工程与工具链（布嘉棋）、D 实验与报告（沈吉源，组长）。
 
-## 9. 已知限制
+## 10. 已知限制
 
 - 输入假定满足 `start < end`、`value > 0`、ID 唯一，遇到非法行会直接报错并指出行号。
 - 暴力枚举 `--method brute` 只用于 `n ≤ 22` 的核对，不作为提交方案。

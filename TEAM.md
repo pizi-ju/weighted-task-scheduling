@@ -8,8 +8,8 @@
 | --- | --- | --- | --- | --- |
 | A 算法核心 | 刘宏宇 | 区间排序 + `p(j)` 二分、DP 状态与转移、解的还原（parent 指针）、100k 规模可扩展性 | `scheduler/dp.py`、核心算法伪代码与正确性证明（归纳法） | 算法设计与实现 10 分、复杂度分析 10 分 |
 | B 策略对照与正确性 | 龚紫健 | 贪心反例（`greedy_counterexample.tsv` + 自造反例）、暴力枚举 oracle（2^n 子集 DP）、随机对拍脚本、合法性校验器 | `baseline/greedy.py`、`tools/oracle.py`、`tests/` 对拍与校验 | 结果正确 10 分、算法设计 10 分 |
-| C 工程与工具链 | 布嘉琪 | 输入输出解析（`tasks.tsv` → `result.tsv`：`max_value / selected_count / selected_ids`）、CLI 子命令、可视化前端（甘特图 + DP 曲线 + 证书）、README 复现步骤 | `main.py`、`viz/`、`README.md`、`requirements.txt` | 工具可运行 10 分 |
-| D 实验与报告 | 沈吉源 | 五组数据（medium_1k / large_10k / stress_100k / dense_10k / sparse_10k）基准、时间与内存测量、分布对结果的影响分析、图表、Report 与演示视频 | `bench/`、`results/*.tsv`、`figures/`、`report.pdf`、演示视频 | 实验对比 10 分、Report 10 分 |
+| C 工程与工具链 | 布嘉棋 | 输入输出解析（`tasks.tsv` → `result.tsv`：`max_value / selected_count / selected_ids`）、CLI 子命令、可视化前端（甘特图 + DP 曲线 + 证书）、README 复现步骤 | `main.py`、`viz/`、`README.md`、`requirements.txt` | 工具可运行 10 分 |
+| D 实验与报告 | 沈吉源（组长） | 五组数据（medium_1k / large_10k / stress_100k / dense_10k / sparse_10k）基准、时间与内存测量、分布对结果的影响分析、图表、Report 与演示视频 | `bench/`、`results/*.tsv`、`figures/`、`report.pdf`、演示视频 | 实验对比 10 分、Report 10 分 |
 
 > 说明：作业说明写的是 5 人一组，若组里还有第 5 人，建议独立承担「答辩演示 + 边界情况与鲁棒性（空文件、重复 ID、超长时间跨度）」。
 
